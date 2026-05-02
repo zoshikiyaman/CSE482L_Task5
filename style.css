@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+    background-color: #e1dcdc;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(images/background.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    background: #000000;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #e3dede;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    margin-top: 120px;
+    margin-left: 120px;
+    text-align: left;
+    font-size: 48px;
+    line-height: 1.4;
+    color: aliceblue;
+}   
+
+button {
+    display: block;
+    margin-left: 150px;
+    padding: 10px 16px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+button a {
+    font-size: 20px;
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+button img {
+    width: 25px;
+    vertical-align: middle;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+}
+
+.image img{
+    margin-top: 100px;
+    margin-right: 100px;
+    height: 500px;
+    display: block;
+    border-radius: 45px;
+}
+
+.about-body{
+    margin-left: 80px;
+    font-size: 30px;
+    margin-right: 80px;
+    color: #e1dcdc;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+    height: 250px;
+    padding: 20px;
+}
+
+.contact-icons{
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-left: 100px;
+}
+
+.contact-icons a {
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top: 220px;
+    z-index: 2;
+}
+
+.contact-text{
+    margin-top: 100px;
+    font-size: 30px; 
+    margin-left: 80px; 
+    margin-right: 80px;
+    color: #e1dcdc;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+    height: 80px;
+    padding: 20px;
+}
+
+.project1-description{
+    margin-left: 80px;
+    font-size: 30px;
+    color: #ffffff;
+    height: 200px;
+    width: 80%;
+    font-style: bold;
+    border-radius: 45px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.project-text{
+    margin-left: 80px;
+    font-size: 30px;
+    color: #ffffff;
+    height: 70px;
+    width: 80%;
+    font-style: bold;
+    border-radius: 25px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.project2-description{
+    margin-left: 80px;
+    font-size: 30px;
+    color: #ffffff;
+    height: 200px;
+    width: 80%;
+    font-style: bold;
+    border-radius: 45px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Portrait mobile 9:16 */
+@media (max-width: 420px) and (orientation: portrait) {
+    body {
+        font-size: 16px;
+        background-position: center;
+        background-size: cover;
+    }
+    nav {
+        padding: 8px 0;
+    }
+    nav a { margin: 0 8px; font-size: 14px; }
+    h1 {
+        margin-top: 40px;
+        margin-left: 16px;
+        font-size: 28px;
+    }
+    .hero { flex-direction: column; padding: 16px; gap: 12px; }
+    .image img { margin-top: 0; margin-right: 0; height: auto; max-width: 100%; border-radius: 18px; }
+    button { margin-left: 16px; }
+    .about-body, .contact-text, .project-text, .project1-description, .project2-description {
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 18px;
+        width: auto;
+        height: auto;
+        padding: 14px;
+    }
+    .contact-icons { margin-left: 16px; gap: 18px; }
+}
+
+/*Tablet landscape 16:9*/
+@media (min-width: 768px) and (max-width: 1200px) and (orientation: landscape) {
+    body { font-size: 18px; }
+    h1 {
+        margin-top: 80px;
+        margin-left: 48px;
+        font-size: 36px;
+    }
+    .hero { padding: 30px 48px; }
+    .image img { height: 360px; margin-right: 48px; }
+    .about-body, .contact-text, .project-text { margin-left: 48px; margin-right: 48px; font-size: 20px; }
+    .project1-description, .project2-description { margin-left: 48px; font-size: 20px; width: 85%; }
+}
+
+/* Small adjustment for very small phones */
+@media (max-width: 320px) {
+    body { font-size: 15px; }
+    h1 { font-size: 24px; margin-left: 12px; }
+}
+
+/* Button hover shadow + accessible transitions */
+button, .btn {
+    transition: transform 200ms ease, box-shadow 200ms ease;
+    will-change: transform, box-shadow;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+button:hover, button:active, .btn:hover, .btn:active {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+button:focus-visible, .btn:focus-visible {
+    outline: none;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35), 0 0 0 4px rgba(255,255,255,0.06);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button, .btn {
+        transition: none;
+        transform: none;
+    }
+}
